@@ -61,15 +61,40 @@ I enjoy developing applications from the ground up, exploring new technologies, 
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ammarsyrf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180" />
+<a href="https://github.com/ammarsyrf?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarsyrf&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" />
+<a href="https://zen.zenerie.my.id">
+<img src="https://img.shields.io/badge/Personal%20Portfolio-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
 </div>
+
+Explore my repositories to discover applications, tools, experiments, and projects I've been building.
+
+
+---
+
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/ammarsyrf">
+  <img src="https://github-readme-stats.vercel.app/api?username=ammarsyrf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" alt="GitHub Stats" />
+</a>
+
+<a href="https://github.com/ammarsyrf">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammarsyrf&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="180" alt="Top Languages" />
+</a>
+
+</div>
+
 
 ---
 
@@ -111,13 +136,15 @@ I build web applications, tools, and digital solutions. Check out my repositorie
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ammarsyrf&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ammarsyrf&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity" />
 
 </div>
+
 
 ---
 
