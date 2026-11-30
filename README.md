@@ -108,34 +108,6 @@ Explore my repositories to discover applications, tools, experiments, and projec
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ammarsyrf&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="100%" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/ammarsyrf?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My%20Repositories-06b6d4?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://zen.zenerie.my.id">
-<img src="https://img.shields.io/badge/Visit-My%20Portfolio-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
-I build web applications, tools, and digital solutions. Check out my repositories to explore what I'm currently working on.
-
----
-
 
 ## 📈 Contribution Activity
 
