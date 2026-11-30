@@ -7,10 +7,10 @@
 
 ```text
 ┌─────────────────────────────────────────────────────────┐
-│  DEVELOPER PROFILE :: AMMARSYRF                        │
+│  DEVELOPER PROFILE :: AMMARSYRF                         │
 │  STATUS ........................ BUILDING               │
-│  ENVIRONMENT .................... WEB / SYSTEMS          │
-│  APPROACH ....................... BUILD > TALK           │
+│  ENVIRONMENT .................... WEB / SYSTEMS         │
+│  APPROACH ....................... BUILD > TALK          │
 └─────────────────────────────────────────────────────────┘
 ```
 
@@ -34,21 +34,21 @@ My work revolves around web applications, backend systems, product development, 
 
 ---
 
-### `02 / MY WORKING ENVIRONMENT`
+### `02 / MY TOOLBOX`
+
+```text
+LANGUAGES       PHP · JavaScript · TypeScript · HTML · CSS
+FRAMEWORKS      Laravel · React · Next.js · Vue · Node.js
+MOBILE          Flutter · Android Studio
+DATABASES       MySQL · PostgreSQL · Redis
+TOOLS           Git · GitHub · VS Code · Tailwind CSS
+```
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,react,nextjs,ts,js,mysql,postgres,redis,flutter,tailwind,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,vue,nodejs,flutter,androidstudio,mysql,postgres,redis,tailwind,html,css,git,github,vscode&theme=dark&perline=9" />
 
 </div>
-
-```text
-BACKEND       → Laravel / PHP
-FRONTEND      → React / Next.js / TypeScript
-DATABASE      → MySQL / PostgreSQL
-MOBILE        → Flutter
-WORKFLOW      → Git / AI-assisted development
-```
 
 ---
 
@@ -110,16 +110,6 @@ I NEED TO KNOW HOW TO BUILD, INVESTIGATE, AND FIGURE IT OUT.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=45&section=footer" width="100%" />
 
-
----
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,vue,nodejs,flutter,androidstudio,mysql,postgres,redis,tailwind,html,css,git,github,vscode&theme=dark&perline=9" />
-
-</div>
 
 ---
 
