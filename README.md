@@ -54,3 +54,13 @@
   <img src="https://streak-stats.demolab.com?user=ammarsyrf&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="GitHub streak" /> <br>
   <img src="https://github-profile-trophy.vercel.app/?username=ammarsyrf&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8" height="150" alt="GitHub trophies" />
 </div>
+
+###
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ammarsyrf/ammarsyrf/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ammarsyrf/ammarsyrf/pacman-output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/ammarsyrf/ammarsyrf/pacman-output/pacman-contribution-graph.svg">
+</picture>
