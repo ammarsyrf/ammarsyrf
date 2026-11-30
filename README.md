@@ -97,42 +97,6 @@ TOOLS           Git · GitHub · VS Code · Tailwind CSS
 
 ---
 
-<div align="center">
-
-```text
-I DON'T NEED TO KNOW EVERYTHING.
-I NEED TO KNOW HOW TO BUILD, INVESTIGATE, AND FIGURE IT OUT.
-```
-
-<img src="https://komarev.com/ghpvc/?username=ammarsyrf&style=flat-square&color=22d3ee&label=VISITORS" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=45&section=footer" width="100%" />
-
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/ammarsyrf?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://zen.zenerie.my.id">
-<img src="https://img.shields.io/badge/Personal%20Portfolio-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
-Explore my repositories to discover applications, tools, experiments, and projects I've been building.
-
-
----
-
-
 ## 📊 GitHub Analytics
 
 <div align="center">
