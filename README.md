@@ -1,53 +1,115 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:06b6d4&height=220&section=header&text=Ammar%20Syarif&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Web%20Developer%20%7C%20Builder%20%7C%20Tech%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=170&section=header&text=AMMAR%20SYARIF&fontSize=52&fontColor=22D3EE&fontAlignY=45&desc=I%20BUILD%20THINGS%20THAT%20ACTUALLY%20RUN.&descSize=15&descColor=8b949e&descAlignY=75" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=750&height=45&lines=Full-Stack+Web+Developer;Laravel+%26+React+Developer;Building+Real-World+Applications;Exploring+AI+%26+Automation;Turning+Ideas+Into+Digital+Products" />
+</div>
 
-<br/>
+```text
+┌─────────────────────────────────────────────────────────┐
+│  DEVELOPER PROFILE :: AMMARSYRF                        │
+│  STATUS ........................ BUILDING               │
+│  ENVIRONMENT .................... WEB / SYSTEMS          │
+│  APPROACH ....................... BUILD > TALK           │
+└─────────────────────────────────────────────────────────┘
+```
 
-<img src="https://komarev.com/ghpvc/?username=ammarsyrf&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/ammarsyrf?style=for-the-badge&color=0e7490&label=FOLLOWERS" />
+I don't just write code to make things look finished.
 
-<br/><br/>
+I build systems, connect ideas, solve operational problems, and occasionally spend way too much time making things work the way they should.
+
+My work revolves around web applications, backend systems, product development, and experimenting with how AI can change the way software gets built.
+
+---
+
+### `01 / WHAT I DO`
+
+| | |
+|---|---|
+| `01` | Build web applications from the ground up |
+| `02` | Design backend systems & application workflows |
+| `03` | Turn operational problems into software |
+| `04` | Experiment with AI agents & development automation |
+| `05` | Break things, investigate, rebuild, improve |
+
+---
+
+### `02 / MY WORKING ENVIRONMENT`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,react,nextjs,ts,js,mysql,postgres,redis,flutter,tailwind,git&theme=dark" />
+
+</div>
+
+```text
+BACKEND       → Laravel / PHP
+FRONTEND      → React / Next.js / TypeScript
+DATABASE      → MySQL / PostgreSQL
+MOBILE        → Flutter
+WORKFLOW      → Git / AI-assisted development
+```
+
+---
+
+### `03 / THINGS I'VE WORKED ON`
+
+> Not just demos. Actual systems, actual workflows, actual problems.
+
+- **Education systems** — LMS platforms, CBT systems, assessment workflows and school administration tools.
+- **Business applications** — Operational systems, digital workflows and application development for real-world use cases.
+- **Transaction-oriented systems** — Applications involving operational processes, users, and business transactions.
+- **Experiments** — AI-assisted coding, automation, developer tooling and whatever catches my curiosity.
+
+---
+
+### `04 / CURRENTLY INTERESTED IN`
+
+```text
+[+] AI AGENTS
+    Making AI useful beyond autocomplete.
+
+[+] SOFTWARE ARCHITECTURE
+    Building maintainable systems without overengineering.
+
+[+] AUTOMATION
+    Eliminating repetitive work through better workflows.
+
+[+] PRODUCT ENGINEERING
+    Turning ideas into software people can actually use.
+```
+
+---
+
+### `05 / THE WORKSHOP`
+
+<div align="center">
+
+<a href="https://github.com/ammarsyrf?tab=repositories">
+<img src="https://img.shields.io/badge/ENTER_THE_WORKSHOP-Explore_Repositories-22D3EE?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" />
+</a>
 
 <a href="https://zen.zenerie.my.id">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/ammarsyrf">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/OPEN_PORTFOLIO-zen.zenerie.my.id-22D3EE?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117" />
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
 
-```yaml
-name: Ammar Syarif
-role: Web Developer
-focus:
-  - Full-Stack Development
-  - Backend Architecture
-  - AI-Assisted Development
-  - Automation
-currently_exploring:
-  - AI Agent Workflows
-  - System Architecture
-  - Modern Web Technologies
+```text
+I DON'T NEED TO KNOW EVERYTHING.
+I NEED TO KNOW HOW TO BUILD, INVESTIGATE, AND FIGURE IT OUT.
 ```
 
-I build web applications, backend systems, and digital solutions focused on solving real-world problems.
+<img src="https://komarev.com/ghpvc/?username=ammarsyrf&style=flat-square&color=22d3ee&label=VISITORS" />
 
-I enjoy developing applications from the ground up, exploring new technologies, experimenting with AI coding agents, and improving development workflows through automation.
+</div>
 
-- 💻 Building full-stack web applications
-- 🏗️ Designing backend systems and application architecture
-- 🤖 Exploring AI agents and AI-assisted development
-- ⚙️ Interested in automation and developer tooling
-- 🚀 Always building, learning, and experimenting
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=45&section=footer" width="100%" />
+
 
 ---
 
