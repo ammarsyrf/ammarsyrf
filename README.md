@@ -108,28 +108,6 @@ Explore my repositories to discover applications, tools, experiments, and projec
 
 ---
 
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ammarsyrf&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity" />
-
-</div>
-
-
----
-
-## 🐍 Contributions in Motion
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ammarsyrf/ammarsyrf/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation" />
-
-</div>
-
----
-
 ## 👾 Pac-Man Contributions
 
 <div align="center">
