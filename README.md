@@ -1,6 +1,21 @@
 <br clear="both">
 
 <h1 align="center">Hi, I'm Ammar Syarif 👋</h1>
+<h1 align="center"># Ammar Syarif | Web Developer
+
+I turn ideas into functional digital products.
+
+I'm a web developer focused on building web applications, backend systems, and digital solutions. I enjoy exploring new technologies, experimenting with AI coding agents, automating workflows, and turning complex ideas into real-world applications.
+
+- 💻 Laravel & React ecosystem
+- 🏗️ Backend systems & application architecture
+- 🤖 AI-assisted development & AI agents
+- ⚙️ Automation & developer tooling
+- 🌱 Constantly building and learning
+
+**Stack:** PHP · Laravel · React · Next.js · TypeScript · MySQL · Tailwind CSS · Flutter
+
+*Code is just the beginning.*</h1>
 
 ###
 
